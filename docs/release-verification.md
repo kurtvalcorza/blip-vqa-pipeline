@@ -105,8 +105,8 @@ Before changing the registry status from `Candidate` to `Release-grade`:
    `BATCH_SIZE = 8`, `TRAINABLE_DECODER_LAYERS = 2`, `BYOD_PATH = ''`, `SIGN_TEXT = 'EXIT'`);
 4. verify that Section 1 reports `NOTEBOOK_SOURCE.repository_revision` equal to the revision recorded in
    `metadata.dimer.generated_from` and that the installed core package versions equal the inline `PINS`
-   (= `pyproject.toml`): `torch==2.14.0`, `transformers==4.57.6`, `safetensors==0.8.0`, `numpy==2.5.3`,
-   `pillow==11.3.0`, `huggingface-hub==0.36.2`, `pyarrow==25.0.1`, imported in the isolated Python 3.12.12, and that
+   (= `pyproject.toml`): `torch==2.14.0`, `transformers==5.20.2`, `safetensors==0.8.0`, `numpy==2.5.3`,
+   `pillow==13.0.0`, `huggingface-hub==1.32.0`, `pyarrow==25.0.1`, imported in the isolated Python 3.12.12, and that
    the run completed in **one pass** with no restart and no error in any cell (a run that needs a restart is
    recorded, but not as a `Run all` PASS);
 5. verify every default-path stage completes:
